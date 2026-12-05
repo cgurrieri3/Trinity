@@ -7,7 +7,6 @@ Christian Gurrieri, Event Reconstruction subteam. Method after Abe et al. 2024 (
 | Path | Contents |
 |---|---|
 | `run_lhfit.py` | v3 fit |
-| `load_care_traces.py` | Stand-alone CARE trace loader |
 | `jobs/` | Job scripts |
 | `notebooks/` | Analysis and energy-model notebooks |
 
