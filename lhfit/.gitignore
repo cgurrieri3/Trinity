@@ -1,0 +1,11 @@
+*.root
+*.joblib
+*.zip
+*.npy
+*.npz
+*.csv
+__pycache__/
+.ipynb_checkpoints/
+results/
+*.out
+*.err
